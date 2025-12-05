@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong - SDG Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">PING PONG</h1>
+    <h2 class="club-name">SDG CLUB</h2>
+
+   
+    <div class="club-photo">
+        <img src="club (2).jpg" alt="Club Photo">
+    </div>
+
+ 
+    <div class="scoreboard">
+        Player: <span id="playerScore">0</span> |
+        Computer: <span id="computerScore">0</span>
+    </div>
+
+ 
+    <div class="timer">
+        Time left: <span id="timeLeft">60</span> sec
+    </div>
+
+   
+    <div class="difficulty">
+        <button onclick="setLevel('easy')">Simple</button>
+        <button onclick="setLevel('medium')">Medium</button>
+        <button onclick="setLevel('hard')">Hard</button>
+    </div>
+
+   
+    <canvas id="gameCanvas"></canvas>
+
+ 
+    <h2 id="resultMessage"></h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
